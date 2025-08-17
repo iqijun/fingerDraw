@@ -1,0 +1,35 @@
+{
+  "rewrites": [
+    {
+      "source": "/draw/(.*)",
+      "destination": "/draw/$1"
+    },
+    {
+      "source": "/draw",
+      "destination": "/draw/index.html"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/draw/(.*)",
+      "dest": "/draw/$1"
+    },
+    {
+      "src": "/draw",
+      "dest": "/draw/index.html"
+    }
+  ],
+  "trailingSlash": false,
+  "cleanUrls": true,
+  "headers": [
+    {
+      "source": "/draw/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ]
+}
